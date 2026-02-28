@@ -10,4 +10,5 @@ dependencies = [
     "httpx>=0.27.0",
     "scalene>=1.5.0",
     "py-spy>=0.3.14",
+    "pyinstrument>=5.1.2",
 ]
